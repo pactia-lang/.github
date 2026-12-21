@@ -1,3 +1,5 @@
+<img src="assets/pactia-logo.png" alt="Pactia glyph" width="120" height="120" />
+
 # Pactia
 
 ### The intent language for the AI era
